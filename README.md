@@ -13,6 +13,33 @@ Cada arquivo traz o enunciado dos exercícios em comentários, seguido da soluç
 
 ---
 
+## ⚙️ Pré-requisitos
+
+| Ferramenta | Para quê | Versão testada | Como instalar |
+|---|---|---|---|
+| [GHCup](https://www.haskell.org/ghcup/) → **GHC / GHCi** | Compilar e rodar o código Haskell (`ghci`) | GHC 9.6.7 | Siga o instalador do site do GHCup. Ele instala o GHC e o GHCi |
+| [SWI-Prolog](https://www.swi-prolog.org/download/stable) → **swipl** | Rodar o código Prolog | SWI-Prolog 9.3.34 | Baixe o instalador do seu sistema no site oficial |
+| [Git](https://git-scm.com/downloads) | Clonar o repositório | qualquer | Baixe no site oficial |
+
+Para conferir se está tudo instalado, rode no terminal:
+
+```bash
+ghc --version
+swipl --version
+git --version
+```
+
+> No Windows, se `swipl` não for reconhecido, marque a opção de **adicionar ao PATH** durante a instalação do SWI-Prolog ou abra os arquivos pelo atalho do programa.
+
+**Clonar o repositório:**
+
+```bash
+git clone https://github.com/Emerson484/programacao-declarativa.git
+cd programacao-declarativa
+```
+
+---
+
 ## Paradigma funcional (Haskell)
 
 | Arquivo | Assuntos |
@@ -34,6 +61,8 @@ cd paradigma-funcional
 ghci 04-listas-e-recursao.hs
 ```
 
+Dentro do GHCi, chame qualquer função definida no arquivo. Use `:r` para recarregar depois de editar e `:q` para sair.
+
 ## Paradigma lógico (Prolog)
 
 | Arquivo | Assuntos |
@@ -50,5 +79,12 @@ ghci 04-listas-e-recursao.hs
 ```bash
 cd paradigma-logico
 swipl 06-grafos.pl
+```
+
+Depois, faça consultas no prompt `?-`:
+
+```prolog
 ?- caminho(a, e, C).
 ```
+
+Use `;` para ver a próxima resposta, `make.` para recarregar depois de editar e `halt.` para sair.
